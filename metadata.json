@@ -1,0 +1,6 @@
+{
+  "name": "Ruta de Aprendizaje: Estructuras y Lógica de Programación",
+  "description": "Plataforma interactiva con 7 módulos de estudio sobre estructuras de datos, modularización, proyectos integradores, algoritmos, POO, excepciones y ejercicios de práctica.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
